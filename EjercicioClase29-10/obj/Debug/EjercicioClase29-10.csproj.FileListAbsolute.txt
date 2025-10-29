@@ -1,0 +1,8 @@
+C:\Users\fcobsan076\Desktop\Cchar\EjercicioClase29-10\EjercicioClase29-10\bin\Debug\EjercicioClase29-10.exe.config
+C:\Users\fcobsan076\Desktop\Cchar\EjercicioClase29-10\EjercicioClase29-10\bin\Debug\EjercicioClase29-10.exe
+C:\Users\fcobsan076\Desktop\Cchar\EjercicioClase29-10\EjercicioClase29-10\bin\Debug\EjercicioClase29-10.pdb
+C:\Users\fcobsan076\Desktop\Cchar\EjercicioClase29-10\EjercicioClase29-10\obj\Debug\EjercicioClase29-10.csproj.AssemblyReference.cache
+C:\Users\fcobsan076\Desktop\Cchar\EjercicioClase29-10\EjercicioClase29-10\obj\Debug\EjercicioClase29-10.csproj.CoreCompileInputs.cache
+C:\Users\fcobsan076\Desktop\Cchar\EjercicioClase29-10\EjercicioClase29-10\obj\Debug\EjercicioClase29-10.exe
+C:\Users\fcobsan076\Desktop\Cchar\EjercicioClase29-10\EjercicioClase29-10\obj\Debug\EjercicioClase29-10.pdb
+C:\Users\fcobsan076\Desktop\Cchar\EjercicioClase29-10\EjercicioClase29-10\obj\Debug\EjercicioClase29-10.exe.config
